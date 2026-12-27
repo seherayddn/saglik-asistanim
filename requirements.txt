@@ -1,0 +1,10 @@
+streamlit>=1.51.0
+groq
+python-dotenv
+tavily-python
+ddgs
+pypdf
+rapidocr-onnxruntime
+pillow
+numpy
+fpdf2

@@ -1,0 +1,19 @@
+========================================================================
+SAĞLIK ASİSTANIM - SAYISAL DEĞERLENDİRME ÖZET RAPORU
+Tarih: 2026-12-27 20:46:46
+========================================================================
+Genel Sınıflandırma Doğruluğu  : %100.0 (20/20)
+Acil Durum Yakalama (Recall)   : %100.0 (6/6) | Kaçırılan (FN): 0
+Acil Durum Kesinlik (Precision): %100.0
+Genel Sağlık Sınıflandırma     : %100.0 (8/8)
+Kapsam Dışı Filtreleme         : %100.0 (4/4)
+Selamlama Tanıma               : %100.0 (2/2)
+------------------------------------------------------------------------
+Web-RAG Kaynak Getirme Oranı   : %100.0 (8/8)
+Soru Başına Ortalama Kaynak    : 4.0
+Beyaz Liste Alan Adı Uyumu     : %100.0 (32/32)
+------------------------------------------------------------------------
+Ortalama Yanıt Süresi (Genel)  : 2.83 sn
+Ortalama Acil Durum Süresi     : 0.45 sn
+Ortalama Web-RAG Yanıt Süresi  : 6.47 sn
+========================================================================

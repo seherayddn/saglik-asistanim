@@ -1,5 +1,7 @@
 # Sağlık Asistanım
 
+**Canlı Uygulama:** [Sağlık Asistanım Web Uygulamasını Aç](https://saglik-asistanim-ai.streamlit.app/)
+
 **Yapay Zekâ Destekli Güvenilir Türkçe Sağlık Bilgilendirme Sistemi**
 
 Sağlık Asistanım; kullanıcıların hastalıklar, belirtiler, tahlil sonuçları ve genel sağlık konularındaki sorularını yalnızca **20 güvenilir tıbbi kaynağa** dayalı Web-RAG mimarisiyle yanıtlayan, **iki katmanlı acil durum (112) koruması**, **sesli soru girişi** ve **PDF/fotoğraf belge analizi** sunan bir bitirme projesi uygulamasıdır.
